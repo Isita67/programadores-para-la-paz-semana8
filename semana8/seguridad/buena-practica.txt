@@ -1,0 +1,3 @@
+Proteger las contraseñas usando claves seguras.
+No compartir credenciales ni información personal.
+Mantener el software y los sistemas actualizados.

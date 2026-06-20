@@ -1,0 +1,5 @@
+No compartir datos personales de los usuarios.
+Utilizar contraseñas seguras y cambiarlas periódicamente.
+Mantener el sistema y las aplicaciones actualizadas.
+Usar conexiones seguras (HTTPS) para transmitir información.
+Limitar el acceso a información sensible solo a usuarios autorizados.
